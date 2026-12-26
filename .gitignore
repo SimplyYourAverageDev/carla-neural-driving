@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.npy
+*.log
+
+# the full size videos are on the releases page (one is over GitHub's 100 MB limit)
+videos/neural_drive_*.mp4
